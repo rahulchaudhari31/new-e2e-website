@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">e2e Cyber Solutions</title>
+  <desc id="description">Web design, development, WordPress and digital marketing for Midlands businesses.</desc>
+  <rect width="1200" height="630" fill="#0B1020" />
+  <circle cx="980" cy="120" r="260" fill="#132039" opacity="0.65" />
+  <circle cx="1100" cy="560" r="220" fill="#132039" opacity="0.4" />
+  <rect x="96" y="120" width="64" height="64" rx="10" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" />
+  <text x="128" y="164" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">e2e</text>
+  <rect x="180" y="145" width="44" height="10" fill="#FF5A1F" />
+  <text x="96" y="320" font-family="Arial, sans-serif" font-size="84" font-weight="700" fill="#FFFFFF">Digital that connects</text>
+  <text x="96" y="410" font-family="Arial, sans-serif" font-size="84" font-weight="700" fill="#FF5A1F">the dots.</text>
+  <text x="96" y="500" font-family="Arial, sans-serif" font-size="30" fill="#C9D4EA">Web design · Development · WordPress · Digital marketing</text>
+  <text x="96" y="550" font-family="Arial, sans-serif" font-size="24" fill="#8FA3C4">e2ecybersolutions.com · 0121 271 0369</text>
+</svg>

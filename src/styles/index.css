@@ -1,0 +1,159 @@
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/space-grotesk-latin.woff2') format('woff2');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ink: #0b1020;
+  --color-ink-soft: #151c31;
+  --color-ink-line: #2a3248;
+  --color-paper: #f6f3ee;
+  --color-paper-dim: #e8e3db;
+  --color-accent: #ff5a1f;
+  --color-accent-dark: #c2410c;
+  --color-teal: #19c3a6;
+  --color-teal-dark: #0f766e;
+  --color-ink-rgb: 11 16 32;
+  --color-ink-soft-rgb: 21 28 49;
+  --color-ink-line-rgb: 42 50 72;
+  --color-paper-rgb: 246 243 238;
+  --color-paper-dim-rgb: 232 227 219;
+  --color-accent-rgb: 255 90 31;
+  --color-accent-dark-rgb: 194 65 12;
+  --color-teal-rgb: 25 195 166;
+  --color-teal-dark-rgb: 15 118 110;
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ink font-body text-paper antialiased;
+    margin: 0;
+    min-width: 320px;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 5px rgb(var(--color-ink-rgb) / 0.18);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display font-semibold tracking-display;
+    text-wrap: balance;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-body text-[11px] font-semibold uppercase tracking-[0.22em];
+  }
+
+  .rule {
+    @apply border-t border-white/10;
+  }
+
+  .rule-dark {
+    @apply border-t border-ink/10;
+  }
+
+  .magnetic {
+    will-change: transform;
+  }
+}
+
+html.custom-cursor-active,
+html.custom-cursor-active * {
+  cursor: none !important;
+}
+
+html.custom-cursor-active input,
+html.custom-cursor-active textarea,
+html.custom-cursor-active select {
+  cursor: auto !important;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink-line);
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

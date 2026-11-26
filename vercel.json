@@ -1,0 +1,11 @@
+{
+  "redirects": [
+    { "source": "/about.php", "destination": "/about", "permanent": true },
+    { "source": "/web-design.php", "destination": "/web-design", "permanent": true },
+    { "source": "/digital-marketing.php", "destination": "/digital-marketing", "permanent": true },
+    { "source": "/development.php", "destination": "/development", "permanent": true },
+    { "source": "/design-and-development.php", "destination": "/design-and-development", "permanent": true },
+    { "source": "/wordpress-websites.php", "destination": "/wordpress-websites", "permanent": true }
+  ],
+  "rewrites": [{ "source": "/((?!assets/|og-image.svg|robots.txt|sitemap.xml).*)", "destination": "/index.html" }]
+}

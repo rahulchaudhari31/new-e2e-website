@@ -1,0 +1,12 @@
+RewriteEngine On
+
+Redirect 301 /about.php /about
+Redirect 301 /web-design.php /web-design
+Redirect 301 /digital-marketing.php /digital-marketing
+Redirect 301 /development.php /development
+Redirect 301 /design-and-development.php /design-and-development
+Redirect 301 /wordpress-websites.php /wordpress-websites
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]

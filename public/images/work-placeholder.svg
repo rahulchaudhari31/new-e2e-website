@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="Placeholder image">
+  <rect width="900" height="600" fill="#F6F3EE"/>
+  <rect x="70" y="70" width="760" height="460" fill="none" stroke="#0B1020" stroke-width="1"/>
+  <path d="M70 250H830M70 420H830M350 70V530M620 70V530" stroke="#0B1020" stroke-opacity="0.14"/>
+  <rect x="350" y="250" width="270" height="170" fill="#FF5A1F"/>
+  <text x="70" y="560" fill="#0B1020" font-family="Arial, sans-serif" font-size="22" letter-spacing="6">IMAGE PLACEHOLDER</text>
+</svg>
