@@ -56,7 +56,7 @@ export function NewsletterForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="rounded-full border border-accent bg-accent px-6 py-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink transition-colors hover:bg-[#ff7445] disabled:opacity-70"
+        className="rounded-full border border-accent bg-accent px-6 py-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink transition-colors hover:bg-[#ff9440] disabled:opacity-70"
       >
         {status === 'sending' ? 'Joining...' : status === 'success' ? 'Joined' : 'Join the list'}
       </button>

@@ -15,6 +15,7 @@ All notable changes to this project are documented here.
 - Added responsive image `srcset`/`sizes`, explicit dimensions, lazy loading, async decoding and hero image preload.
 - Moved the hero image and Inter/Space Grotesk fonts to local WebP/WOFF2 assets to remove third-party render blocking.
 - Added handover docs, environment example and Prettier configuration.
+- Final local QA: lint clean, production build clean, CDP route/form/interaction checks pass at 375/768/1280/1536px with no console errors, Lighthouse home 84/100/100/100 (performance/accessibility/best practices/SEO).
 
 ## Client confirmations before launch
 

@@ -4,6 +4,7 @@ import { home } from '../../data/home'
 import { site } from '../../data/site'
 import { useReducedMotion } from '../../hooks/useReducedMotion'
 import { imageSrcSet } from '../../lib/images'
+import { FlowBackground } from '../animations/FlowBackground'
 import { KineticHeadline } from '../animations/KineticHeadline'
 import { Button } from '../ui/Button'
 import { Container } from '../ui/Container'
@@ -51,8 +52,8 @@ export function Hero() {
 
   return (
     <section className="relative overflow-hidden pb-20 pt-28 sm:pt-36 lg:pb-32 lg:pt-44">
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-white/10" />
-      <Container className="grid gap-16 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:gap-12">
+      <FlowBackground />
+      <Container className="relative z-10 grid gap-16 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:gap-12">
         <div className="relative z-10">
           <p className="eyebrow flex items-center gap-4 text-teal">
             <span className="h-px w-10 bg-accent" aria-hidden="true" />
@@ -62,7 +63,10 @@ export function Hero() {
             aria-label={home.hero.headline}
             className="mt-8 max-w-[15ch] text-[clamp(3rem,6.6vw,6.6rem)] font-semibold leading-[0.92] tracking-display"
           >
-            <KineticHeadline text={home.hero.headline} />
+            <KineticHeadline
+              text={home.hero.headline}
+              underlineWords={{ missing: 'teal', link: 'accent', business: 'teal', audience: 'accent' }}
+            />
           </h1>
           <p className="mt-8 max-w-xl text-base leading-relaxed text-paper/65 sm:text-lg">
             {site.about.body}
@@ -132,7 +136,7 @@ export function Hero() {
                 <polyline
                   points={chartPoints}
                   fill="none"
-                  stroke="#FF5A1F"
+                  stroke="#ff7a1a"
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"

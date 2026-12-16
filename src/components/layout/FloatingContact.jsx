@@ -91,7 +91,7 @@ export function FloatingContact() {
         onClick={() => setOpen((value) => !value)}
         aria-expanded={open}
         aria-controls="quick-contact"
-        className="inline-flex items-center gap-3 rounded-full border border-accent bg-accent px-5 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-ink shadow-lg transition-colors hover:bg-[#ff7445]"
+        className="inline-flex items-center gap-3 rounded-full border border-accent bg-accent px-5 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-ink shadow-lg transition-colors hover:bg-[#ff9440]"
       >
         {open ? <X size={17} /> : <MessageCircle size={17} />}
         Let’s talk

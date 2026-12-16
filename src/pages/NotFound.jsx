@@ -65,15 +65,15 @@ export function NotFound() {
             className="w-full max-w-xl"
           >
             <path d="M40 238H560" stroke="rgba(246,243,238,0.18)" strokeWidth="1" />
-            <rect x="40" y="248" width="520" height="18" fill="#151C31" stroke="rgba(246,243,238,0.18)" />
+            <rect x="40" y="248" width="520" height="18" fill="#0c352a" stroke="rgba(246,243,238,0.18)" />
             {[80, 180, 280, 380, 480].map((x) => (
               <motion.circle
                 key={x}
                 cx={x}
                 cy="278"
                 r="16"
-                fill="#0B1020"
-                stroke="#19C3A6"
+                fill="#06231c"
+                stroke="#2fd39a"
                 strokeWidth="2"
                 animate={reducedMotion ? undefined : { rotate: 360 }}
                 transition={{ duration: 3, repeat: Infinity, ease: 'linear' }}
@@ -88,13 +88,13 @@ export function NotFound() {
               style={{ transformOrigin: '440px 168px' }}
             >
               <ellipse cx="440" cy="168" rx="48" ry="62" fill="#F6F3EE" />
-              <path d="M412 142c8-12 22-20 37-21" stroke="#FF5A1F" strokeWidth="6" strokeLinecap="round" fill="none" />
-              <circle cx="422" cy="172" r="4" fill="#0B1020" />
-              <circle cx="458" cy="172" r="4" fill="#0B1020" />
-              <path d="M424 196q16 12 32 0" stroke="#0B1020" strokeWidth="3" fill="none" strokeLinecap="round" />
+              <path d="M412 142c8-12 22-20 37-21" stroke="#ff7a1a" strokeWidth="6" strokeLinecap="round" fill="none" />
+              <circle cx="422" cy="172" r="4" fill="#06231c" />
+              <circle cx="458" cy="172" r="4" fill="#06231c" />
+              <path d="M424 196q16 12 32 0" stroke="#06231c" strokeWidth="3" fill="none" strokeLinecap="round" />
             </motion.g>
 
-            <path d="M492 120l18-18M500 148h26M486 176l22 8" stroke="#FF5A1F" strokeWidth="3" strokeLinecap="round" />
+            <path d="M492 120l18-18M500 148h26M486 176l22 8" stroke="#ff7a1a" strokeWidth="3" strokeLinecap="round" />
             <text x="40" y="72" fill="rgba(246,243,238,0.45)" fontFamily="Space Grotesk" fontSize="14" letterSpacing="4">
               QUALITY CONTROL
             </text>

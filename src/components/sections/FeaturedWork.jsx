@@ -5,6 +5,7 @@ import { home } from '../../data/home'
 import { useReducedMotion } from '../../hooks/useReducedMotion'
 import { getGsap, loadGsap, scheduleScrollTriggerRefresh } from '../../lib/gsap'
 import { imageSrcSet } from '../../lib/images'
+import { FlowBackground } from '../animations/FlowBackground'
 import { Container } from '../ui/Container'
 import { SectionHeading } from '../ui/SectionHeading'
 
@@ -68,13 +69,14 @@ export function FeaturedWork() {
     <section
       ref={sectionRef}
       id="work"
-      className="bg-paper py-24 text-ink sm:py-32 lg:flex lg:h-screen lg:min-h-[720px] lg:flex-col lg:justify-center lg:overflow-hidden lg:py-0"
+      className="relative isolate overflow-hidden bg-paper py-24 text-ink sm:py-32 lg:flex lg:h-screen lg:min-h-[720px] lg:flex-col lg:justify-center lg:py-0"
     >
-      <Container className="lg:mb-12">
+      <FlowBackground tone="light" intensity="subtle" />
+      <Container className="relative z-10 lg:mb-12">
         <SectionHeading tone="light" index="04" eyebrow={home.work.eyebrow} title={home.work.title} />
       </Container>
 
-      <div className="w-full overflow-x-auto pb-8 lg:overflow-visible lg:pb-0">
+      <div className="relative z-10 w-full overflow-x-auto pb-8 lg:overflow-visible lg:pb-0">
         <ul ref={trackRef} className="flex w-max snap-x snap-mandatory gap-6 px-5 lg:px-12">
           {home.work.projects.map((project) => (
             <li
@@ -83,7 +85,6 @@ export function FeaturedWork() {
             >
               <Link
                 to={project.href}
-                data-cursor="view"
                 className="group block"
               >
                 <div className="relative aspect-[4/3] overflow-hidden border border-ink/15">

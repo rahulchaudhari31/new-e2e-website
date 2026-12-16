@@ -1,7 +1,7 @@
 export const palette = {
-  ink: '#0B1020',
+  ink: '#06231c',
   paper: '#F6F3EE',
-  accent: '#FF5A1F',
-  teal: '#19C3A6',
-  line: '#2A3248',
+  accent: '#ff7a1a',
+  teal: '#2fd39a',
+  line: '#1d5443',
 }

@@ -1,12 +1,14 @@
 import { home } from '../../data/home'
 import { site } from '../../data/site'
+import { FlowBackground } from '../animations/FlowBackground'
 import { Button } from '../ui/Button'
 import { Container } from '../ui/Container'
 
 export function FinalCta() {
   return (
     <section className="relative overflow-hidden bg-ink py-28 sm:py-40">
-      <Container className="relative">
+      <FlowBackground intensity="subtle" />
+      <Container className="relative z-10">
         <p className="eyebrow text-teal">{home.finalCta.eyebrow}</p>
         <h2 className="mt-8 max-w-[13ch] text-[clamp(3rem,8vw,8rem)] font-semibold leading-[0.9] tracking-display">
           {home.finalCta.title}

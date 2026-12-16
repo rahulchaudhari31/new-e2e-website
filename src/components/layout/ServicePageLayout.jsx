@@ -4,6 +4,7 @@ import { getRelatedServices } from '../../data/services'
 import { site } from '../../data/site'
 import { imageSrcSet } from '../../lib/images'
 import { breadcrumbSchema, serviceSchema } from '../../data/structuredData'
+import { FlowBackground } from '../animations/FlowBackground'
 import { Seo } from '../seo/Seo'
 import { Button } from '../ui/Button'
 import { Container } from '../ui/Container'
@@ -30,13 +31,14 @@ export function ServicePageLayout({ page, children, afterInteractive }) {
       />
 
       <section className="relative overflow-hidden border-b border-white/10 bg-ink pb-20 pt-28 sm:pb-28 sm:pt-36">
+        <FlowBackground intensity="subtle" />
         <div className="pointer-events-none absolute inset-0 opacity-40" aria-hidden="true">
           <div className="absolute left-1/4 top-0 h-full w-px bg-white/5" />
           <div className="absolute left-2/3 top-0 h-full w-px bg-white/5" />
           <div className="absolute bottom-1/3 left-0 h-px w-full bg-white/5" />
         </div>
 
-        <Container className="relative">
+        <Container className="relative z-10">
           <nav aria-label="Breadcrumb">
             <ol className="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-paper/65">
               <li>

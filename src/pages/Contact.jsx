@@ -1,6 +1,7 @@
 import { site } from '../data/site'
 import { faqSchema, localBusinessSchema } from '../data/structuredData'
 import { Seo } from '../components/seo/Seo'
+import { FlowBackground } from '../components/animations/FlowBackground'
 import { ContactDetails } from '../components/sections/contact/ContactDetails'
 import { ContactFaq } from '../components/sections/contact/ContactFaq'
 import { ContactForm } from '../components/sections/contact/ContactForm'
@@ -17,8 +18,9 @@ export function Contact() {
         jsonLd={[localBusinessSchema, faqSchema(site.contact.faq, 'Contact questions')]}
       />
 
-      <section className="border-b border-white/10 bg-ink pb-24 pt-32 sm:pb-32 sm:pt-40">
-        <Container>
+      <section className="relative isolate overflow-hidden border-b border-white/10 bg-ink pb-24 pt-32 sm:pb-32 sm:pt-40">
+        <FlowBackground intensity="subtle" />
+        <Container className="relative z-10">
           <Reveal>
             <p className="eyebrow flex items-center gap-4 text-teal">
               <span className="h-px w-10 bg-accent" aria-hidden="true" />

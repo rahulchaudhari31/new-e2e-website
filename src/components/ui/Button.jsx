@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom'
 import { useReducedMotion } from '../../hooks/useReducedMotion'
 
 const variants = {
-  primary: 'border-accent bg-accent text-ink hover:bg-[#ff7445]',
+  primary: 'border-accent bg-accent text-ink hover:bg-[#ff9440]',
   ghost: 'border-white/20 text-paper hover:border-accent hover:text-accent',
   light: 'border-ink/20 text-ink hover:border-accent hover:text-accent',
 }

@@ -1,5 +1,6 @@
 import { home } from '../../data/home'
 import { site } from '../../data/site'
+import { FlowBackground } from '../animations/FlowBackground'
 import { Container } from '../ui/Container'
 import { Reveal } from '../ui/Reveal'
 import { SectionHeading } from '../ui/SectionHeading'
@@ -8,8 +9,9 @@ export function AboutTeaser() {
   const { nodes } = home.aboutTeaser
 
   return (
-    <section id="about" className="bg-paper py-24 text-ink sm:py-32">
-      <Container>
+    <section id="about" className="relative isolate overflow-hidden bg-paper py-24 text-ink sm:py-32">
+      <FlowBackground tone="light" intensity="subtle" />
+      <Container className="relative z-10">
         <SectionHeading
           tone="light"
           index="01"
@@ -32,14 +34,14 @@ export function AboutTeaser() {
               <path
                 d="M80 100 H640"
                 fill="none"
-                stroke="#0B1020"
+                stroke="#06231c"
                 strokeOpacity="0.28"
                 strokeWidth="1"
                 vectorEffect="non-scaling-stroke"
               />
-              <circle cx="80" cy="100" r="7" fill="#19C3A6" />
-              <circle cx="640" cy="100" r="7" fill="#FF5A1F" />
-              <rect x="320" y="68" width="80" height="64" fill="#0B1020" />
+              <circle cx="80" cy="100" r="7" fill="#2fd39a" />
+              <circle cx="640" cy="100" r="7" fill="#ff7a1a" />
+              <rect x="320" y="68" width="80" height="64" fill="#06231c" />
               <text
                 x="360"
                 y="107"
@@ -55,7 +57,7 @@ export function AboutTeaser() {
                 x="80"
                 y="146"
                 textAnchor="middle"
-                fill="#0B1020"
+                fill="#06231c"
                 fontSize="11"
                 letterSpacing="2.2"
               >
@@ -65,7 +67,7 @@ export function AboutTeaser() {
                 x="640"
                 y="146"
                 textAnchor="middle"
-                fill="#0B1020"
+                fill="#06231c"
                 fontSize="11"
                 letterSpacing="2.2"
               >

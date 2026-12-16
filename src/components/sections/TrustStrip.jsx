@@ -1,6 +1,7 @@
 import { home } from '../../data/home'
 import { site } from '../../data/site'
 import { useReducedMotion } from '../../hooks/useReducedMotion'
+import { FlowBackground } from '../animations/FlowBackground'
 import { Container } from '../ui/Container'
 import { Counter } from '../ui/Counter'
 
@@ -19,8 +20,9 @@ export function TrustStrip() {
   ))
 
   return (
-    <section className="border-b border-white/10 bg-ink py-12 sm:py-16" aria-label="Clients and track record">
-      <Container className="mb-10 flex items-center gap-4">
+    <section className="relative isolate overflow-hidden border-b border-white/10 bg-ink py-12 sm:py-16" aria-label="Clients and track record">
+      <FlowBackground intensity="subtle" />
+      <Container className="relative z-10 mb-10 flex items-center gap-4">
         <span className="eyebrow text-teal">{home.trust.eyebrow}</span>
         <span className="h-px flex-1 bg-white/10" aria-hidden="true" />
       </Container>
@@ -38,7 +40,7 @@ export function TrustStrip() {
         )}
       </div>
 
-      <Container className="mt-12">
+      <Container className="relative z-10 mt-12">
         <dl className="grid grid-cols-2 border-t border-white/10 lg:grid-cols-4">
           {site.stats.map((stat) => (
             <div

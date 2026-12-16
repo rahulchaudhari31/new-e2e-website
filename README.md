@@ -72,3 +72,11 @@ npm run preview
 ```
 
 Then check routes at `375px`, `768px`, `1280px` and `1536px`, test reduced motion, keyboard navigation, form success/error states, and confirm no console errors or build warnings.
+
+Optional Lighthouse check against the preview server:
+
+```bash
+npx lighthouse http://localhost:4173/ --chrome-flags="--headless=new --no-sandbox --disable-gpu" --output=html --output-path=./lighthouse.html
+```
+
+Latest local home-page result: Performance 84, Accessibility 100, Best Practices 100, SEO 100. Scores vary by machine and network conditions.

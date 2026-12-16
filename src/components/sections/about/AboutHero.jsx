@@ -1,11 +1,13 @@
 import { ArrowDownRight } from 'lucide-react'
 import { about } from '../../../data/about'
+import { FlowBackground } from '../../animations/FlowBackground'
 import { Container } from '../../ui/Container'
 import { Reveal } from '../../ui/Reveal'
 
 export function AboutHero() {
   return (
     <section className="relative overflow-hidden border-b border-white/10 bg-ink pb-24 pt-32 sm:pb-32 sm:pt-40">
+      <FlowBackground intensity="subtle" />
       <div className="pointer-events-none absolute inset-0 opacity-50" aria-hidden="true">
         <div className="absolute left-1/4 top-0 h-full w-px bg-white/5" />
         <div className="absolute left-2/3 top-0 h-full w-px bg-white/5" />
@@ -18,7 +20,7 @@ export function AboutHero() {
         e2e
       </span>
 
-      <Container className="relative grid gap-12 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-end">
+      <Container className="relative z-10 grid gap-12 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-end">
         <Reveal>
           <p className="eyebrow flex items-center gap-4 text-teal">
             <span className="h-px w-10 bg-accent" aria-hidden="true" />

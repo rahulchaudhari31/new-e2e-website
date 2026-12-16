@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { home } from '../../data/home'
 import { testimonials } from '../../data/testimonials'
 import { useReducedMotion } from '../../hooks/useReducedMotion'
+import { FlowBackground } from '../animations/FlowBackground'
 import { Container } from '../ui/Container'
 import { SectionHeading } from '../ui/SectionHeading'
 
@@ -53,8 +54,9 @@ export function Testimonials() {
   const current = testimonials[active]
 
   return (
-    <section id="testimonials" className="border-y border-white/10 bg-ink py-24 sm:py-32">
-      <Container>
+    <section id="testimonials" className="relative isolate overflow-hidden border-y border-white/10 bg-ink py-24 sm:py-32">
+      <FlowBackground intensity="subtle" />
+      <Container className="relative z-10">
         <SectionHeading
           index="05"
           eyebrow={home.testimonials.eyebrow}

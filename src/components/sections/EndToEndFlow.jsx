@@ -435,12 +435,16 @@ export function EndToEndFlow({ mode = 'full' }) {
                   exit={{ opacity: 0, y: reducedMotion ? 0 : -8 }}
                   transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                 >
-                  <p className="eyebrow text-accent-dark lg:text-accent">Station {currentStation.number}</p>
-                  <h3 className="mt-3 text-3xl tracking-tight">{currentStation.title}</h3>
-                  <p className="mt-4 text-sm leading-relaxed text-current opacity-70">
+                  <p className="eyebrow !text-accent-dark lg:!text-accent">
+                    Station {currentStation.number}
+                  </p>
+                  <h3 className="mt-3 text-3xl tracking-tight !text-ink lg:!text-paper">
+                    {currentStation.title}
+                  </h3>
+                  <p className="mt-4 text-sm leading-relaxed !text-ink/65 lg:!text-paper/65">
                     {currentStation.description}
                   </p>
-                  <p className="mt-4 text-xs leading-relaxed text-current opacity-70">
+                  <p className="mt-4 text-xs leading-relaxed !text-ink/65 lg:!text-paper/65">
                     {currentStation.transform}
                   </p>
                 </motion.div>
